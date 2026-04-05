@@ -1,0 +1,48 @@
+# ASHA-VANI — requirements.txt
+# Pinned versions. Every team member installs from THIS file.
+# Usage: pip install -r requirements.txt
+
+# ── Core ML stack ────────────────────────────────────────────
+torch
+torchvision
+torchaudio
+transformers
+accelerate
+peft
+datasets
+tokenizers
+safetensors
+einops
+
+# ── Oumi (mandatory sponsor tool) ───────────────────────────
+oumi
+
+# ── Training utilities ───────────────────────────────────────
+trl
+scipy
+# bitsandbytes — CUDA only (Windows/Linux). Skip on Mac.
+# Install separately on CUDA machines: pip install bitsandbytes
+
+# ── Constrained decoding (Person A, Week 6) ─────────────────
+outlines
+
+# ── Audio (Person B) ─────────────────────────────────────────
+sounddevice
+numpy
+
+# ── Web server (Person C) ───────────────────────────────────
+fastapi
+uvicorn
+python-multipart
+pydantic
+
+# ── Dev / notebooks ─────────────────────────────────────────
+jupyter
+ipywidgets
+matplotlib
+pandas
+
+# ── Utilities ────────────────────────────────────────────────
+python-dotenv
+requests
+tqdm
